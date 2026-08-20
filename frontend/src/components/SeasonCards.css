@@ -1,0 +1,119 @@
+.season-container {
+  margin-top: 40px;
+}
+
+/* 🌟 MAIN CARD */
+.season-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 30px;
+  color: white;
+  box-shadow: 0 0 20px rgba(0,255,255,0.2);
+  transition: 0.3s;
+}
+
+.season-card:hover {
+  box-shadow: 0 0 40px rgba(0,255,255,0.6);
+}
+
+/* HEADER */
+.season-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rainfall {
+  margin: 10px 0;
+}
+
+/* GRID */
+.crop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* CROP CARD */
+.crop-card {
+  background: rgba(255,255,255,0.05);
+  padding: 12px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.crop-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TAG COLORS */
+.tag {
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.tag.High {
+  background: green;
+}
+
+.tag.VeryHigh {
+  background: darkgreen;
+}
+
+.tag.Medium {
+  background: gray;
+}
+
+/* ADVICE */
+.advice {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+/* 🔥 ACTIVE SEASON GLOW */
+.season-card.active {
+  border: 2px solid #00fff7;
+  box-shadow: 0 0 30px #00fff7, 0 0 60px rgba(0,255,255,0.5);
+  transform: scale(1.02);
+}
+.crop-card {
+  background: rgba(255,255,255,0.05);
+  padding: 12px;
+  border-radius: 12px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.crop-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🤖 AI TAG */
+.ai-tag {
+  margin-top: 5px;
+  color: #00ff9f;
+  font-size: 12px;
+}
+
+/* TAG COLORS */
+.tag {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.tag.High {
+  background: green;
+}
+
+.tag.VeryHigh {
+  background: darkgreen;
+}
+
+.tag.Medium {
+  background: gray;
+}

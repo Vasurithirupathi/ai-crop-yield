@@ -1,0 +1,52 @@
+.agri-panel {
+  margin-top: 30px;
+}
+
+/* 💰 FINANCE */
+.finance-card {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.finance-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.finance-grid div {
+  text-align: center;
+}
+
+/* 🌱 CROP */
+.crop-rec-card {
+  background: linear-gradient(135deg, #1e7d32, #43a047);
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+}
+
+.crop-list {
+  margin-top: 15px;
+}
+
+.crop-item {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  background: white;
+  color: green;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
